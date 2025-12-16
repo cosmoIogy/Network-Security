@@ -1,0 +1,12 @@
+OSI MODEL
+
+Layer 1: Physical Layer
+- hardware cords 
+
+Layer 2: Data-Link Layer
+- MAC Address (AA:BB:CC:DD:EE:FF)
+
+Common Layer 2 attacks include:
+- address resolution protocol (ARP) cache poisoning attacks 
+- media access control (MAC) flooding attacks 
+- MAC cloning attacks (or MAC spoofing attacks) 
